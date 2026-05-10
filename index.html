@@ -1,0 +1,61 @@
+<!--Sham Husari-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Todo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700&family=Italianno&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+<img class="lace" src="images/lace.png" alt="lace overlay"/>
+
+<header class="hero">
+  <h1 class="todo-title">Todo</h1>
+</header>
+
+<main class="layout">
+
+<!-- left: tasks -->
+<section class="panel">
+
+  <div class="add-box">
+    <input id="taskTitle" placeholder="Task name" />
+    <input id="taskDate" type="date" />
+    <button id="addTaskBtn">Add Task</button>
+  </div>
+
+  <h3>Active Tasks</h3>
+  <div id="activeTasks"></div>
+
+  <h3>Completed</h3>
+  <div id="completedTasks"></div>
+
+  <button class="reset-btn" onclick="resetTasks()">Reset all tasks</button>
+
+</section>
+
+<!-- right: calendar -->
+<section class="panel">
+
+  <div class="calendar-header">
+    <button onclick="changeMonth(-1)">‹</button>
+    <h2 id="monthLabel"></h2>
+    <button onclick="changeMonth(1)">›</button>
+  </div>
+
+  <div id="calendarGrid"></div>
+
+</section>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

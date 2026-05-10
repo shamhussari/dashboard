@@ -1,0 +1,5 @@
+I created a dark aesthetic productivity dashboard inspired by Monday.com and Trello. I wanted to make something that was both funtional and visually appealing because I enjoy designs that feel aesthetic and immersive. 
+It includes a working to-do list and calendar system where users can add tasks, assign due dates, mark tasks as completed, and save their tasks using local storage.
+I used HTML, CSS, and JavaScript to build the project, along with responsive design, DOM manipulation, and local storage features.
+The part I am most proud of is the overall visual design and how the calendar and task system work together. I especially enjoyed creating a more elegant and atmospheric interface instead of a basic productivity app.
+I would improve the project by adding drag-and-drop features,( which I will probably be working on during the summer ) recurring tasks, smoother animations, and more advanced organization tools.
